@@ -67,7 +67,7 @@
 	"homepage": "https://apify.com/novi/threads-scraper?fpr=7hce1m",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/novii-dev/n8n-node-threads-scraper.git"
+		"url": "git+https://github.com/novii-dev/n8n-node-threads-scraper.git"
 	},
 	"bugs": {
 		"url": "https://apify.com/novi/threads-scraper/issues"
