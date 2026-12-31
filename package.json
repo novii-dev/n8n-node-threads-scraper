@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-threads-scraper",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Scrape Meta Threads posts from profiles, keyword search and post URLs: text, likes, replies, reposts, quotes, media, links and author. Profile followers and bio. Date filter. No login, fast HTTP.",
 	"keywords": [
 		"n8n-community-node-package",
